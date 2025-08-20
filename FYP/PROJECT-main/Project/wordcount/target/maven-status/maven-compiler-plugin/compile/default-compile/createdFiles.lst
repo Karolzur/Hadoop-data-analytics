@@ -1,0 +1,3 @@
+hadoop\WordCountDriver.class
+hadoop\WordCountMapper.class
+hadoop\WordCountReducer.class

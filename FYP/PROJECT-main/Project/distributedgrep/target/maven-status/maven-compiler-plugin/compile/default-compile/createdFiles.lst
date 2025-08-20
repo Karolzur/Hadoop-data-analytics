@@ -1,0 +1,3 @@
+hadoop1\DistributedGrepDriver.class
+hadoop1\DistributedGrepReducer.class
+hadoop1\DistributedGrepMapper.class
